@@ -1,6 +1,5 @@
-html, body {
+html {
   overflow-x: hidden;
-  max-width: 100%;
 }
 
 html[data-theme="light"] {
@@ -1545,16 +1544,24 @@ html[data-theme="light"] .skill-bar-track {
     font-size: 0.62rem;
     letter-spacing: 0.1em;
     color: var(--accent);
-    opacity: 0;
-    transform: translateX(-6px);
+    opacity: 1;
+    transform: none;
     transition:
         opacity 0.25s,
         transform 0.25s;
+    white-space: nowrap;
 }
 
-.proj-card:hover .proj-expand {
-    opacity: 1;
-    transform: translateX(0);
+@media (min-width: 769px) {
+  .proj-expand {
+      opacity: 0;
+      transform: translateX(-6px);
+  }
+
+  .proj-card:hover .proj-expand {
+      opacity: 1;
+      transform: translateX(0);
+  }
 }
 
 /* ═══════════════════════════════════════
