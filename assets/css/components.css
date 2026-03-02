@@ -1,0 +1,33 @@
+/* Experience Stack */
+
+.exp-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.exp-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.75rem;
+    font-size: 0.72rem;
+    border-radius: 999px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    transition: all 0.25s ease;
+}
+
+.exp-pill i {
+    font-size: 0.9rem;
+}
+
+.exp-pill span {
+    font-weight: 500;
+}
+
+.exp-pill:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
