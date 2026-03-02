@@ -1991,3 +1991,57 @@ footer {
     color: var(--accent);
     font-weight: 600;
 }
+
+@media (max-width: 768px) {
+
+  /* Reduce section title size */
+  .section-title {
+    font-size: 2.2rem;
+    line-height: 1.1;
+  }
+
+  /* Reduce top gap below section label */
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  /* Certification cards tighter */
+  .cert-card {
+    padding: 1.8rem 1.5rem;
+    border-radius: 18px;
+  }
+
+  /* Reduce spacing between cards */
+  .cert-grid {
+    gap: 1.5rem;
+  }
+
+  /* Icon smaller and tighter */
+  .cert-card img,
+  .cert-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1rem;
+  }
+
+  /* Title inside card */
+  .cert-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .cert-card p {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .sec-title {
+    font-size: 1.9rem;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    max-width: 100%;
+  }
+
+}
