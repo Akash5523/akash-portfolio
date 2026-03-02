@@ -1,3 +1,8 @@
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 html[data-theme="light"] {
     --bg: #f3f6fb;
     --surface: #ffffff;
@@ -565,6 +570,12 @@ html[data-theme="light"] .loader-logo {
     bottom: 0;
     left: -80px;
     animation: float2 18s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .orb {
+    display: none;
+  }
 }
 
 @keyframes float1 {
